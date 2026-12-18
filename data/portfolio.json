@@ -260,8 +260,8 @@
         "position": "Course Assistant at New York University",
         "location": "Brooklyn, NY",
         "bullets": [
-          "Built a 5-microservice ML safeguard lab (FastAPI, Docker Compose) routing requests through two custom MobileNetV2 guard models and a Food11 classifier via short-circuit logic; generated synthetic edge-case data and benchmarked median/p95/p99 inference latency to quantify the cost of each safety layer.",
-          "Reviewed end-to-end MLOps systems from 30 teams (110 students) on Chameleon Cloud across design, code, and live demos, assessing them against production criteria: experiment tracking, automated retraining, drift monitoring, secrets hygiene, and container reproducibility; delivered structured feedback that teams used to remediate issues such as data leakage and shortcut/proxy learning."
+          "Built a 5-microservice ML safeguard lab with FastAPI and Docker Compose, routing requests through MobileNetV2 guard models with short-circuit logic and benchmarking p95/p99 latency against direct inference.",
+          "Reviewed MLOps architecture, code, and live demos across 30 teams, identifying blocking issues such as data leakage, training-pipeline mismatches, and reproducibility gaps."
         ]
       },
       {
@@ -271,8 +271,8 @@
         "position": "Data Science Intern at Micron Technology",
         "location": "Taoyuan, Taiwan",
         "bullets": [
-          "Architected a production-scale Python pipeline and self-serve Streamlit app over 33GB of bi-weekly fab-dispatch logs, surfacing key scheduling drivers via an explainable LightGBM/SHAP model for reproducible, evidence-based tuning adopted across teams.",
-          "Engineered repo-documentation tools for an enterprise application with over one million lines of code using Prompt Engineering and sub-task agents; cut token usage 10x and projected ~3x gain in developer efficiency."
+          "Built a multi-agent LLM tool that recursively documents a 1M+ line legacy codebase into a searchable hierarchy; cut codebase questions from hours to minutes, with 10x lower token usage and projected 3x developer efficiency.",
+          "Built an explainable-ML pipeline that shows fab line engineers which scheduling factors drive each dispatch decision, running LightGBM and SHAP in Python over up to 33GB of bi-weekly production dispatch logs in a Streamlit app."
         ]
       },
       {
@@ -282,8 +282,8 @@
         "position": "Software Developer at CARITY AI",
         "location": "Ontario, Canada",
         "bullets": [
-          "Automated CI/CD for an LLM-based product by containerizing 4 microservices on AWS ECS with GitHub Actions, reducing infrastructure costs by 40% and cutting deployment time by 70%.",
-          "Delivered a Retrieval-Augmented Generation (RAG) proof-of-concept showing a potential 5x token-usage reduction, shaping the team's cost-optimization roadmap."
+          "Containerized 4 LLM-pipeline microservices on AWS ECS with GitHub Actions CI/CD, cutting infrastructure cost by 40% and deployment time by 70%; right-sized with k6 load tests and Grafana.",
+          "Built an agentic RAG proof-of-concept in LlamaIndex with function-calling tools over structured spec data; benchmarks showed a potential ~5x token reduction and correct answers where the baseline returned wrong specs, shaping the team's cost-optimization roadmap."
         ]
       },
       {
@@ -293,9 +293,9 @@
         "position": "Software Engineer at MoBagel",
         "location": "Taichung, Taiwan",
         "bullets": [
-          "Engineered a full-stack material management system for the Taiwan Water Corporation (national utility, 7M+ households), migrating its legacy Java application to automate inventory and budgeting over millions of historical records.",
-          "Introduced GitFlow and an Agile workflow that scaled the engineering process as the team tripled from 10 to 30, enabling a smooth transition recognized by the supervising manager.",
-          "Discovered and reported critical security flaws, including SQL-injection vectors and a publicly exposed, unauthenticated test database that risked a large-scale breach of decades of records."
+          "Rebuilt Taiwan Water Corporation's legacy Java inventory system (national utility, 7M+ households) as a full-stack C#, .NET, Vue.js, and SQL Server application, designing APIs and queries for new accounting reports over millions of records.",
+          "Designed and led adoption of a GitFlow and Agile workflow with the PM, replacing Word-document issue tracking with a shared issue board as the team grew from 10 to 30 members.",
+          "Identified and reported SQL-injection flaws and an unauthenticated public test database containing sensitive procurement records, prompting migration to a restricted internal network and enforcement of parameterized queries."
         ]
       },
       {
@@ -305,7 +305,7 @@
         "position": "Software Engineering Intern at Mindtronic AI",
         "location": "Taipei, Taiwan",
         "bullets": [
-          "Rebuilt the entire backend in Go from a legacy Node.js service, owning 53 RESTful APIs end to end (design, implementation, and SQL-injection hardening) while reliably processing 480K+ entries weekly."
+          "Rebuilt an in-vehicle monitoring product's backend in Go and PostgreSQL, replacing a legacy Node.js service; owned all 53 REST APIs and SQL-injection hardening, while handling 480K+ entries weekly."
         ]
       }
     ],
@@ -355,6 +355,7 @@
         "Docker",
         "AWS",
         "Terraform",
+        "Kubernetes",
         "GitHub Actions",
         "Airflow",
         "Prometheus",
@@ -390,8 +391,8 @@
         "location": "New York, NY",
         "dates": "September 2025 - December 2025",
         "details": [
-          "Architected a CI/CD pipeline on Travis CI and AWS Elastic Beanstalk with strict merge gates (linting, 85%+ test coverage), automating deployment on every approved PR.",
-          "Built RESTful and real-time WebSocket APIs with Django 5 and Channels, and reviewed all team PRs for system design and code quality.",
+          "Owned CI/CD for a five-person team using Travis CI and AWS Elastic Beanstalk, enforcing linting, automated tests, and an 85% coverage gate on PRs before deployment to dev/prod.",
+          "Led code reviews (47 of 108 teammate PRs) and served as rotating Scrum Master; merged 5 of 9 production releases and caught breaking changes to deployment scripts, API base URLs, and test configuration.",
           "Advised by Professor Gennadiy Civil (Adjunct; Senior Engineering Manager at Google)."
         ]
       },

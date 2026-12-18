@@ -261,8 +261,8 @@
         "position": "紐約大學課程助教",
         "location": "紐約州布魯克林",
         "bullets": [
-          "建置由 5 個微服務組成的 ML 安全防護實驗（FastAPI、Docker Compose），以短路邏輯把請求依序送過兩個自訂的 MobileNetV2 防護模型和一個 Food11 分類器；另外產生合成的邊界案例資料，量測中位數、p95、p99 推論延遲，把每一層防護的代價算清楚。",
-          "審查 30 組團隊（110 位學生）跑在 Chameleon Cloud 上的完整 MLOps 系統，從設計、程式碼到現場展示逐一檢視，依正式環境標準評估：實驗追蹤、自動化再訓練、飄移監控、機密資訊管理與容器可重現性；給出客製化回饋，以利學生修正資料洩漏、shortcut learning 等問題。"
+          "以 FastAPI 和 Docker Compose 建置由 5 個微服務組成的 ML 安全防護實驗，用短路邏輯讓請求依序通過 MobileNetV2 防護模型，並和直接推論相比，量測 p95、p99 延遲。",
+          "檢視 30 組團隊的 MLOps 架構、程式碼與現場展示，找出會卡住專案的問題，例如資料洩漏、訓練 pipeline 前後不一致，以及無法重現的環境。"
         ]
       },
       {
@@ -272,8 +272,8 @@
         "position": "Micron Technology 資料科學實習生",
         "location": "台灣桃園",
         "bullets": [
-          "針對每兩週 33GB 的晶圓廠排程紀錄，設計出 Python pipeline 和可自助操作的 Streamlit 應用，以可解釋的 LightGBM/SHAP 模型找出影響排程的關鍵因子，讓各團隊都能依證據、可重現地調參數。",
-          "為一套超過百萬行程式碼的企業應用開發 repo 文件工具，運用 Prompt Engineering 與子任務 agent，把 token 用量壓到十分之一，預估開發效率可提升約 3 倍。"
+          "打造多 agent 協作的 LLM 工具，把超過百萬行的舊程式碼庫遞迴整理成可搜尋的階層式文件；原本要花幾小時才查得到的程式碼問題，縮短到幾分鐘，token 用量降到十分之一，預估開發效率可提升 3 倍。",
+          "建置可解釋的 ML pipeline，讓晶圓廠產線工程師看懂每一次派工決策是由哪些排程因子主導：以 Python 執行 LightGBM 與 SHAP，分析每兩週最多 33GB 的正式派工紀錄，結果呈現在 Streamlit 應用中。"
         ]
       },
       {
@@ -283,8 +283,8 @@
         "position": "CARITY AI 軟體開發工程師",
         "location": "加拿大安大略省",
         "bullets": [
-          "以 GitHub Actions 把 4 個微服務容器化部署到 AWS ECS，為一項 LLM 產品自動化 CI/CD，基礎設施成本降低 40%、部署時間縮短 70%。",
-          "交付檢索增強生成（RAG）的概念驗證，顯示 token 用量有機會降到五分之一，也定調了團隊的成本最佳化路線。"
+          "以 GitHub Actions 建立 CI/CD，把 4 個 LLM pipeline 微服務容器化部署到 AWS ECS，基礎設施成本降低 40%、部署時間縮短 70%；並用 k6 壓力測試搭配 Grafana 找出合適的資源規格。",
+          "以 LlamaIndex 打造 agentic RAG 概念驗證，針對結構化的規格資料撰寫 function-calling 工具；基準測試顯示 token 用量有機會降到約五分之一，而且在 baseline 回答錯誤規格的題目上也能答對，進而定調了團隊的成本最佳化路線。"
         ]
       },
       {
@@ -294,9 +294,9 @@
         "position": "MoBagel 軟體工程師",
         "location": "台灣台中",
         "bullets": [
-          "為台灣自來水公司（全國性公用事業，服務 700 萬戶以上）打造全端材料管理系統，遷移 Java 舊系統，自動化數百萬筆歷史紀錄的庫存與預算作業。",
-          "導入 GitFlow 與敏捷開發流程，讓工程流程跟上團隊從 10 人擴編到 30 人的節奏。",
-          "找出並回報重大資安漏洞，包括 SQL injection 的攻擊面，以及一座對外公開、不需驗證就能連上的測試資料庫，那可能讓數十年份的紀錄大規模外洩。"
+          "把台灣自來水公司（全國性公用事業，服務 700 萬戶以上）的 Java 舊庫存系統，以 C#、.NET、Vue.js 與 SQL Server 重建成全端應用，並為新的會計報表設計 API 與查詢，處理數百萬筆紀錄。",
+          "與 PM 共同設計並推動 GitFlow 與敏捷開發流程，在團隊從 10 人擴編到 30 人的過程中，以共用的 issue 看板取代原本用 Word 文件追蹤問題的做法。",
+          "找出並回報 SQL injection 漏洞，以及一座不需驗證就能從外部連上、存有敏感採購紀錄的測試資料庫，促成資料庫移入受限制的內部網路，並落實參數化查詢。"
         ]
       },
       {
@@ -306,7 +306,7 @@
         "position": "Mindtronic AI 軟體工程實習生",
         "location": "台灣台北",
         "bullets": [
-          "把原本的 Node.js 舊服務整個以 Go 重寫，設計、實作 53 支 RESTful API 並防範 SQL injection，每週穩定處理 48 萬筆以上資料。"
+          "以 Go 和 PostgreSQL 重建車載監控產品的後端，取代原本的 Node.js 舊服務；負責全部 53 支 REST API 與 SQL injection 防護，每週處理 48 萬筆以上資料。"
         ]
       }
     ],
@@ -356,6 +356,7 @@
         "Docker",
         "AWS",
         "Terraform",
+        "Kubernetes",
         "GitHub Actions",
         "Airflow",
         "Prometheus",
@@ -391,8 +392,8 @@
         "location": "紐約州紐約市",
         "dates": "September 2025 - December 2025",
         "details": [
-          "以 Travis CI 和 AWS Elastic Beanstalk 建立 CI/CD pipeline，設下嚴格的合併門檻（linting、85% 以上測試覆蓋率），每一個通過審查的 PR 都自動部署。",
-          "用 Django 5 和 Channels 開發 RESTful 與即時 WebSocket API，並審查所有團隊 PR 的系統設計與程式碼品質。",
+          "負責五人團隊的 CI/CD，使用 Travis CI 與 AWS Elastic Beanstalk，PR 部署到 dev 和 prod 環境前，必須通過 linting、自動化測試與 85% 覆蓋率門檻。",
+          "主導 code review（審查隊友 108 個 PR 中的 47 個），並輪流擔任 Scrum Master；合併 9 次正式版發布中的 5 次，擋下部署腳本、API base URL 與測試設定的破壞性變更。",
           "指導教授為 Gennadiy Civil（兼任教授，同時是 Google 資深工程經理）。"
         ]
       },
